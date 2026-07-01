@@ -1,2 +1,3 @@
-# auditoria-bucket-s3
-Auditoría y Auto-Remediación de Cubos S3 Públicos
+# Auditoría y Auto-Remediación de Buckets S3 Públicos
+
+La práctica está [aquí](https://github.com/alvarolinarescabre/auditoria-bucket-s3/wiki)
